@@ -1,0 +1,14 @@
+
+
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://genai-project-5glf.onrender.com/api/:path*"
+    },
+    {
+      "source": "/(.*)",
+      "destination": "/index.html"
+    }
+  ]
+}
